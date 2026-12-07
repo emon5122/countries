@@ -17,6 +17,6 @@ jobs:
                   node-version: 22.23.4
                   cache: "pnpm"
             - run: pnpm install --frozen-lockfile
-            - uses: cloudflare/wrangler-action@v3
+            - uses: cloudflare/wrangler-action@v4
               with:
                   apiToken: ${{ secrets.CF_API_TOKEN }}
